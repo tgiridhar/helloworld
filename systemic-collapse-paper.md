@@ -63,11 +63,31 @@ The phenomenology of integration failure, in either domain, is therefore not dar
 
 This generates a falsifiable prediction. If the reflexive trap holds, then the institutions tasked with diagnosing inter-institutional fragmentation should themselves degrade, in measurable ways, *before* explicit collective recognition that degradation is occurring — exactly as PCI declines before behavioral unresponsiveness in graded sedation (Casali et al., 2013). Concretely: cross-institutional citation networks, regulatory-coordination linkages, fact-checking inter-agreement, and standardized signal reach (currency, measurement, scientific consensus) should show characteristic spectral and topological signatures of impending phase transition (Scheffer et al., 2009) — declining variance reduction across regions, rising lag in cross-region adjustment, narrowing radius of standardized exchange — while local narratives within each fragment continue to register the situation as normal. The same variables that PCI tracks in the brain (compressibility of perturbation responses across a network) and that pottery, coin, and letter distributions track in the historical record (compressibility of material and informational exchange across a polity) should be measurable contemporaneously.
 
-## 6. Conclusion
+## 6. Application: Testing the Theory Against 2026–2030
+
+The framework above makes empirical predictions about *what integration failure looks like in progress*. It does not predict that any particular civilization is collapsing. It does, however, identify a specific set of measurable indicators whose joint movement would constitute evidence of integration loss — and which the theory predicts will move *before* explicit collective recognition that anything is wrong, because the institutions of recognition are themselves part of the integrative layer.
+
+We treat the period 2026–2030 as a natural test. Five distinguishable forces are concurrently stressing the long-range integrative layer of contemporary high-income societies, and each maps onto a specific prediction the theory generates.
+
+**6.1 Generative AI and the evidentiary commons.** The shared evidentiary substrate of modern coordination — photographs, video, signed text, audited records, peer-reviewed publication — depended on a stable cost asymmetry: producing veridical evidence was cheap, fabricating it convincingly was expensive (Farid, 2022). Diffusion models, large language models, and voice-cloning systems have inverted that asymmetry within roughly four years. The theory predicts that the *first observable signature* will not be a collapse of belief in any one source but a rising variance in what fragments accept as evidence — exactly the pattern Vosoughi, Roy, and Aral (2018) documented for textual misinformation, now extended to all modalities. A specific 2026–2030 prediction follows: provenance-attestation systems (C2PA, cryptographic content credentials) will be adopted unevenly across regions and platforms (Rosenthol, 2022), producing not a unified evidentiary commons but a patchwork in which each fragment trusts a different attestation chain — the archipelago pattern in informational form.
+
+**6.2 Disintermediation of humans by AI agents.** Inter-institutional coordination has historically been carried by humans communicating with humans across institutional boundaries: lawyers reading lawyers, regulators reading filings, journalists reading sources. Agentic LLM systems are now increasingly drafting, summarizing, and replying on both ends of these exchanges (Bommasani et al., 2021; Shavit et al., 2023). The theory predicts a specific failure mode: *the appearance of integration without integration.* When both ends of a communication are LLM-mediated, surface coherence rises (the messages parse, the citations look right) while effective causal coupling falls (no human at either end has a model of the system the message is about). This is the precise inverse of the Massimini/Casali signature: high local response complexity, near-zero genuine long-range causal propagation. We predict that PCI-analogue measures applied to inter-institutional document networks — for instance, the algorithmic compressibility of regulatory–industry exchanges, or of cross-jurisdictional court filings — will *decrease* during 2026–2030 even as raw document volume rises.
+
+**6.3 Algorithmic personalization and the loss of a shared meta-perspective.** Recommender systems already produce measurably divergent informational diets across users (Bakshy, Messing, & Adamic, 2015; Cinelli et al., 2021). LLM-mediated interfaces personalize not just selection but *phrasing and framing* of the same underlying facts, producing what Kreps, McCain, and Brundage (2022) call synthetic-text-induced epistemic asymmetry. The theory's prediction here is uncomfortably specific: each fragment will generate a locally coherent account of the present moment, and there will be no longer be a vantage point from which the divergence between accounts is itself visible to participants. Sidonius Apollinaris in fifth-century Gaul wrote letters about dinner parties; the 2026–2030 analog is the user whose feed is internally consistent and whose neighbor's feed is also internally consistent and whose disagreement is therefore framed as bad faith rather than as a structural symptom. This is the reflexive trap of §5 in real time.
+
+**6.4 Degradation of the institutions that would diagnose the trap.** The single sharpest prediction of the theory was that institutions tasked with cross-fragment diagnosis should degrade *before* explicit collective recognition. The 2024–2026 collapse of large-platform fact-checking partnerships, the discrediting of public-health communication infrastructure, the replication crisis compounded by AI-generated submissions to scientific journals (Else, 2023; Van Noorden & Perkel, 2023), and the documented decline in trust in news media to historical lows (Newman et al., 2024) are all instances of the predicted degradation. The theory says the next-stage signature will be subtler: the surviving diagnostic institutions will continue to *publish*, but their outputs will fail to propagate across fragments — a localized PCI signature in the institutional layer.
+
+**6.5 Geopolitical bifurcation of technical stacks.** The hardening of separate US and PRC AI, semiconductor, and standards stacks (Allen, 2023; Khan, 2021) is the macroscopic analog of the same pattern. The Bronze Age shared Akkadian; the modern integrated period shared TCP/IP, IEEE standards, and a broadly common scientific literature. A bifurcated stack does not eliminate global function — both sides will continue to produce frontier models — but it removes the cross-fragment integrative layer. The theory predicts: cross-stack scientific co-authorship and cross-stack open-source contribution rates will fall faster than within-stack rates during 2026–2030, with cross-stack standardization lag (the time between a standard being adopted in one stack and being recognized in the other) rising as a leading indicator.
+
+**6.6 What the theory does not predict.** It is essential to be precise about what the framework rules out. It does not predict civilizational collapse in the cinematic sense; integration loss is compatible with rising local GDP, rising local life expectancy, and rising local technological capability — exactly as Bronze Age villages continued farming and Maya rural populations persisted. It does not predict that AI is necessarily a fragmenting force. AI could in principle *raise* effective long-range coordination — universal translation, unified provenance attestation, cross-jurisdictional formal verification — and the same model that warns of the danger identifies the lever. The theory is neutral on which way the variable moves; it is sharp only on the claim that *this is the variable to watch* and that local indicators (GDP, productivity, even subjective well-being within fragments) will be misleading either way.
+
+**6.7 Falsifiable summary prediction.** Concretely, the theory predicts that an index combining (i) cross-jurisdictional standardization lag, (ii) cross-stack scientific co-authorship rate, (iii) cross-fragment evidentiary consensus on a fixed reference set of factual claims, (iv) algorithmic compressibility of inter-institutional document exchanges, and (v) the reach radius of standardized signals (currency, measurement, citation, legal precedent) will exhibit early-warning statistical signatures of critical transition (rising autocorrelation, rising variance, slowing recovery from perturbation; Scheffer et al., 2009; Dakos et al., 2012) during 2026–2030, *before* any major institution publicly recognizes systemic incoherence. If those signatures do not appear, the theory's application to the present period is wrong. If they appear and are followed by explicit recognition only in retrospect, the theory has predicted the most epistemologically alarming feature of the failure mode it describes — and the recommendation in §7 follows with some urgency.
+
+## 7. Conclusion
 
 Brains losing consciousness and civilizations losing coherence are usually treated as unrelated phenomena in unrelated disciplines. The structural evidence suggests they are two instances of the same failure mode in integrated complex systems: local function preserved, long-range integration lost, phase transition rather than gradient, and a post-collapse attractor that is stable but unrecoverable from within. Most importantly, both share an epistemological asymmetry — the very faculty that would notice the failure is the faculty that fails — so that the subjective signature of collapse is false normalcy rather than alarm.
 
-If integration is a real and measurable property rather than a metaphor, the methodological priority for both neuroscience and the study of contemporary social systems is the same: stop measuring local activity and start measuring effective long-range coordination. That is the variable that goes first, the variable that matters, and the variable that the system itself cannot see going.
+If integration is a real and measurable property rather than a metaphor, the methodological priority for both neuroscience and the study of contemporary social systems is the same: stop measuring local activity and start measuring effective long-range coordination. That is the variable that goes first, the variable that matters, and the variable that the system itself cannot see going. Applied to 2026–2030, the theory does not predict catastrophe; it predicts that catastrophe, *if* it is occurring, will not feel like catastrophe from inside any fragment, and that the indicators worth watching are the ones the fragments themselves are structurally unable to read.
 
 ---
 
@@ -75,7 +95,11 @@ If integration is a real and measurable property rather than a metaphor, the met
 
 Alkire, M. T., Hudetz, A. G., & Tononi, G. (2008). Consciousness and anesthesia. *Science*, 322(5903), 876–880.
 
+Allen, G. C. (2023). *Choking Off China's Access to the Future of AI*. Center for Strategic and International Studies.
+
 Baars, B. J. (1988). *A Cognitive Theory of Consciousness*. Cambridge University Press.
+
+Bakshy, E., Messing, S., & Adamic, L. A. (2015). Exposure to ideologically diverse news and opinion on Facebook. *Science*, 348(6239), 1130–1132.
 
 Bar-Yam, Y. (1997). *Dynamics of Complex Systems*. Addison-Wesley.
 
@@ -85,6 +109,8 @@ Bayne, T., Seth, A. K., & Massimini, M. (2020). Are there islands of awareness? 
 
 Bohm, D. (1980). *Wholeness and the Implicate Order*. Routledge.
 
+Bommasani, R., et al. (2021). On the opportunities and risks of foundation models. arXiv:2108.07258.
+
 Buldyrev, S. V., Parshani, R., Paul, G., Stanley, H. E., & Havlin, S. (2010). Catastrophic cascades of failures in interdependent networks. *Nature*, 464, 1025–1028.
 
 Casali, A. G., Gosseries, O., Rosanova, M., Boly, M., Sarasso, S., Casali, K. R., Casarotto, S., Bruno, M.-A., Laureys, S., Tononi, G., & Massimini, M. (2013). A theoretically based index of consciousness independent of sensory processing and behavior. *Science Translational Medicine*, 5(198), 198ra105.
@@ -93,13 +119,21 @@ Cline, E. H. (2014). *1177 B.C.: The Year Civilization Collapsed*. Princeton Uni
 
 Cline, E. H. (2024). *After 1177 B.C.: The Survival of Civilizations*. Princeton University Press.
 
+Cinelli, M., De Francisci Morales, G., Galeazzi, A., Quattrociocchi, W., & Starnini, M. (2021). The echo chamber effect on social media. *PNAS*, 118(9), e2023301118.
+
+Dakos, V., Carpenter, S. R., Brock, W. A., et al. (2012). Methods for detecting early warnings of critical transitions in time series illustrated using simulated ecological data. *PLoS ONE*, 7(7), e41010.
+
 Dehaene, S., & Naccache, L. (2001). Towards a cognitive neuroscience of consciousness. *Cognition*, 79, 1–37.
 
 Demarest, A. A., Rice, P. M., & Rice, D. S. (Eds.). (2004). *The Terminal Classic in the Maya Lowlands*. University Press of Colorado.
 
 Demertzi, A., et al. (2019). Human consciousness is supported by dynamic complex patterns of brain signal coordination. *Science Advances*, 5(2), eaat7603.
 
+Else, H. (2023). Abstracts written by ChatGPT fool scientists. *Nature*, 613, 423.
+
 Engel, D., & Malone, T. W. (2018). Integrated information as a metric for group interaction. *PLoS ONE*, 13(10), e0205335.
+
+Farid, H. (2022). Creating, weaponizing, and detecting deep fakes. *Annual Review of Vision Science*, 8, 423–446.
 
 Ferrarelli, F., Massimini, M., Sarasso, S., Casali, A., Riedner, B. A., Angelini, G., Tononi, G., & Pearce, R. A. (2010). Breakdown in cortical effective connectivity during midazolam-induced loss of consciousness. *PNAS*, 107(6), 2681–2686.
 
@@ -113,6 +147,10 @@ Hofstadter, D. R. (2007). *I Am a Strange Loop*. Basic Books.
 
 Kennett, D. J., et al. (2022). Drought-induced civil conflict among the ancient Maya. *Nature Communications*, 13, 3911.
 
+Khan, S. M. (2021). *U.S.–China Semiconductor Competition: Geopolitical Threats, Market Realities, and Common Ground*. Center for Security and Emerging Technology.
+
+Kreps, S., McCain, R. M., & Brundage, M. (2022). All the news that's fit to fabricate: AI-generated text as a tool of media misinformation. *Journal of Experimental Political Science*, 9(1), 104–117.
+
 Luhmann, N. (1995). *Social Systems*. Stanford University Press.
 
 Luppi, A. I., et al. (2019). Consciousness-specific dynamic interactions of brain integration and functional diversity. *Nature Communications*, 10, 4616.
@@ -125,13 +163,19 @@ Massimini, M., Ferrarelli, F., Huber, R., Esser, S. K., Singh, H., & Tononi, G. 
 
 McAnany, P. A., & Yoffee, N. (Eds.). (2010). *Questioning Collapse*. Cambridge University Press.
 
+Newman, N., Fletcher, R., Robertson, C. T., Eddy, K., & Nielsen, R. K. (2024). *Reuters Institute Digital News Report 2024*. Reuters Institute for the Study of Journalism.
+
 Oizumi, M., Albantakis, L., & Tononi, G. (2014). From the phenomenology to the mechanisms of consciousness: Integrated Information Theory 3.0. *PLoS Computational Biology*, 10(5), e1003588.
+
+Rosenthol, L. (2022). C2PA: The world's first industry standard for content provenance. *Proceedings of SPIE*, 12226.
 
 Sarasso, S., Casali, A. G., Casarotto, S., Rosanova, M., Sinigaglia, C., & Massimini, M. (2021). Consciousness and complexity: a consilience of evidence. *Neuroscience of Consciousness*, 2021(2), niab023.
 
 Scheffer, M. (2009). *Critical Transitions in Nature and Society*. Princeton University Press.
 
 Scheffer, M., Bascompte, J., Brock, W. A., Brovkin, V., Carpenter, S. R., Dakos, V., Held, H., van Nes, E. H., Rietkerk, M., & Sugihara, G. (2009). Early-warning signals for critical transitions. *Nature*, 461, 53–59.
+
+Shavit, Y., et al. (2023). *Practices for Governing Agentic AI Systems*. OpenAI Technical Report.
 
 Sunderaraman, P., & Cosentino, S. (2017). Integrating the constructs of anosognosia and metacognition. *Current Neurology and Neuroscience Reports*, 17, 27.
 
@@ -154,6 +198,10 @@ Turchin, P. (2023). *End Times: Elites, Counter-Elites, and the Path of Politica
 Turchin, P., & Nefedov, S. A. (2009). *Secular Cycles*. Princeton University Press.
 
 van der Leeuw, S. E. (2020). *Social Sustainability, Past and Present: Undoing Unintended Consequences for the Earth's Survival*. Cambridge University Press.
+
+Van Noorden, R., & Perkel, J. M. (2023). AI and science: what 1,600 researchers think. *Nature*, 621, 672–675.
+
+Vosoughi, S., Roy, D., & Aral, S. (2018). The spread of true and false news online. *Science*, 359(6380), 1146–1151.
 
 Ward-Perkins, B. (2005). *The Fall of Rome and the End of Civilization*. Oxford University Press.
 
